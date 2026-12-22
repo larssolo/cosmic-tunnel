@@ -290,6 +290,16 @@ const StartScreen: React.FC<StartScreenProps> = ({ onStart }) => {
           </a>{" "}
           ARCADE &nbsp;·&nbsp; <span style={{ color: "#555" }}>v{__APP_VERSION__}</span>
         </p>
+        <p className="mt-3 text-[9px] md:text-[10px]">
+          <a
+            href="https://www.kodekid.app/cases/cosmic-retro-tunnel-game"
+            target="_blank"
+            rel="noopener"
+            style={{ color: "#00ffff", textDecoration: "underline", textShadow: "0 0 6px #00ffff" }}
+          >
+            MADE BY KODEKID
+          </a>
+        </p>
       </div>
     </div>
   );
